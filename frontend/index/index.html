@@ -1,0 +1,9 @@
+{% extends "base/html/base.html" %}
+
+{% block extra_css %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='index/css/styles.css') }}"/>
+{% endblock %}
+
+{% block content %}
+<h1>Добро пожаловать на сайт!</h1>
+{% endblock %}

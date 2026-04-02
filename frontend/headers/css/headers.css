@@ -1,0 +1,26 @@
+.parametrs-table {
+    width: 60% !important;
+    margin-left: auto;
+    margin-right: auto;
+    box-shadow: 3px -12px 45px 0px rgba(131, 181, 219, 0.64);
+}
+
+.parametrs-table * {
+    background-color: rgba(0,0,0,0) !important;
+    backdrop-filter: blur(3px);
+}
+
+#warning-empty-parametrs {
+    text-align: center;
+    font-size: 2rem;
+    color: red;
+}
+#header-page {
+    margin-top: 1em;
+    text-align: center;
+    color: white;
+}
+
+html,body {
+    overflow-x: hidden;
+}

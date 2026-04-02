@@ -1,0 +1,47 @@
+# Core Flask и сервер
+Flask==3.0.2
+Werkzeug==3.0.1
+gunicorn==21.2.0  # Добавьте, если нет
+click==8.1.6
+itsdangerous==2.1.2
+Jinja2==3.1.2
+MarkupSafe==2.1.5
+
+# Асинхронность и HTTP
+aiofiles==23.2.1
+anyio==4.2.0
+asgiref==3.7.2
+h11==0.14.0
+httpcore==1.0.2
+httpx==0.26.0
+idna==3.6
+sniffio==1.3.0
+
+# Базы данных (если используете)
+# psycopg2-binary  # для PostgreSQL
+# pymongo          # для MongoDB
+# redis            # для Redis
+
+# Утилиты
+python-dotenv==1.0.1
+python-multipart==0.0.9
+PyYAML==6.0.1
+requests==2.31.0
+certifi==2023.11.17
+urllib3==2.0.7
+six==1.16.0
+python-dateutil==2.8.2
+pytz==2024.1
+
+# Если нужна авторизация
+PyJWT==2.7.0
+passlib==1.7.4
+cryptography==41.0.7
+oauthlib==3.2.2
+
+# Для JSON
+simplejson==3.19.2
+
+# Для валидации (если нужно)
+pydantic==1.10.14
+typing_extensions==4.10.0

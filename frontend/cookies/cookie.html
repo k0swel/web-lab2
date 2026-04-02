@@ -1,0 +1,41 @@
+{% extends "base/html/base.html" %}
+{% block extra_css %}
+    <link rel="stylesheet" href="{{ url_for('static', filename='cookies/css/cookie.css') }}"/>
+{% endblock %}
+
+{% block content %}
+<h1 id="header-page">Cookie</h1>
+
+<form method="POST" style="width:400px; margin: 2em auto;">
+    <div class="mb-3">
+        <label for="cookie_name" class="form-label" style="color:white;">Имя</label>
+        <input type="text" class="form-control" id="cookie_name" name="cookie_name" required>
+    </div>
+    <div class="mb-3">
+        <label for="cookie_value" class="form-label" style="color:white;">Значение</label>
+        <input type="text" class="form-control" id="cookie_value" name="cookie_value">
+    </div>
+    <button type="submit" class="btn btn-success w-100">Установить cookie</button>
+</form>
+
+{% if cookies|length == 0 %}
+    <div id="warning-empty-parametrs">Cookie в запросе отсутствуют!</div>
+{% else %}
+<table class="table table-dark parametrs-table" style="width: 60%; margin-left: auto; margin-right: auto">
+    <thead>
+        <tr>
+            <th scope="col">Name</th>
+            <th scope="col">Value</th>
+        </tr>
+    </thead>
+    <tbody>
+    {% for key, value in cookies.items() %}
+        <tr>
+            <td>{{ key }}</td>
+            <td>{{ value }}</td>
+        </tr>
+    {% endfor %}
+    </tbody>
+</table>
+{% endif %}
+{% endblock %}
